@@ -1,0 +1,2 @@
+# Analytics plan
+Business dashboard: session starts, play_end rate, errored session rate, watch hours, buffer seconds; filter by date/region/device. Operational dashboard: run trends, record reconciliation, quality rates by rule/layer, freshness, duration, incident/action status. Definitions: one session attributed to its UTC start date; play_end is successful ending, not completion of a movie. Error/completion denominators = started sessions. Operational and customer experience metrics must not be conflated.
