@@ -1,0 +1,18 @@
+{
+  "dataset_id": "netflix_synthetic_s10000_seed42_v1",
+  "synthetic": true,
+  "schema_version": 1,
+  "seed": 42,
+  "session_count": 10000,
+  "file_name": "netflix_synthetic_s10000_seed42_v1.jsonl",
+  "file_size_bytes": 6512011,
+  "sha256": "6bea96b33b1778bcaf3388b48df023e6f876d4c02662b21a5064201058b1d8b9",
+  "timezone": "UTC",
+  "late_threshold_seconds": 300,
+  "validation_scope": "Generator-injected labels; independently reconcile in Databricks. Invalid rows are valid JSON with missing fields and unknown event type.",
+  "raw_rows": 22654,
+  "expected_valid_unique": 21987,
+  "expected_exact_duplicates": 567,
+  "expected_invalid_rows": 100,
+  "expected_late_unique_events": 4468
+}
